@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Vue Cookie Reader",
+  "version": "1.0",
+
+  "action": {
+    "default_popup": "popup.html"
+  },
+
+  "permissions": ["cookies", "tabs", "activeTab", "storage"],
+
+  "host_permissions": [
+    "<all_urls>"
+  ],
+
+  "background": {
+    "service_worker": "background.js"
+  }
+}
